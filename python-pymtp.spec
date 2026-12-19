@@ -5,7 +5,7 @@ Summary:	A python binding to libmtp
 
 Name:		python-%{module}
 Version:	0.0.6
-Release:	2
+Release:	3
 License:	GPLv3
 Group:		Development/Python
 Url:		https://nick125.com/projects/pymtp
